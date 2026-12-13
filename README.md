@@ -1,26 +1,37 @@
 # Hi, I'm Amir 👋
 
-**Backend engineer focused on systems that make good trade-offs under failure — not just APIs that work on the happy path.**
+**Backend engineer focused on building reliable systems and making good engineering trade-offs — especially beyond the happy path.**
 
-I work mainly in Python, focused on backend development, APIs, and automation.
+I work primarily with Python, building backend services, APIs, integrations, and automation systems.
 
 ### Technologies
 
-**Python · FastAPI · Django · SQL · PostgreSQL · MongoDB · Docker · Linux · Git**
+**Python · Django · FastAPI · SQL · PostgreSQL · MongoDB · Docker · Linux · Git**
 
 ### What I do
 
 - Backend & API development
-- Automation & resilient data pipelines
-- System design
+- System integrations and automation
+- Data processing and resilient pipelines
+- System design and architectural problem-solving
 
-Open to backend, automation, and data-focused roles across different kinds of startups — happy to get up to speed on a new domain fast.
+Interested in backend, automation, and data-focused engineering roles across different domains and product environments.
 
 ### 🚀 Featured Projects
 
-- **[VC Portfolio Jobs](https://github.com/amir-mov/vc-portfolio-jobs)** — Turns a VC's public portfolio page into a filtered list of open jobs at every company they've backed. Adaptive crawling that tries the cheapest strategy first and automatically recovers from bot detection, with proxy rotation and resumable batch runs across dozens of VCs.
-- **[fastapi-clean-mongo](https://github.com/amir-mov/fastapi-clean-mongo)** — A clean-architecture FastAPI service backed by MongoDB — modular layering, dependency injection, and JWT authentication.
-- **[twitter-login](https://github.com/amir-mov/twitter-login)** — A FastAPI microservice using Kafka to handle login requests asynchronously, with JWT auth, MongoDB via Beanie ODM, and rate limiting.
+- **[VC Portfolio Jobs](https://github.com/amir-mov/vc-portfolio-jobs)** — Extracts portfolio companies from VC websites and discovers their open positions. Features adaptive crawling, browser automation, API discovery, validation, and resumable batch processing.
+- **[fastapi-clean-mongo](https://github.com/amir-mov/fastapi-clean-mongo)** — A FastAPI service built around Clean Architecture principles, featuring modular components, dependency injection, MongoDB, and JWT authentication.
+- **[twitter-login](https://github.com/amir-mov/twitter-login)** — An asynchronous login service using FastAPI and Kafka, with JWT authentication, MongoDB through Beanie ODM, and rate limiting.
+
+### 📚 Previous GitHub Activity
+
+Before moving to this account, I maintained another GitHub profile where I accumulated several years of development activity and worked on personal and open-source projects.
+
+I've migrated my projects to this account while preserving their original Git history where possible. Some historical profile statistics and achievements could not be transferred.
+
+**Selected highlights from my previous profile:**
+
+<!-- Add screenshots of your previous contribution graph, repositories, and achievements here. -->
 
 ### Connect
 
