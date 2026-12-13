@@ -31,7 +31,7 @@ I've migrated my projects to this account while preserving their original Git hi
 
 **Selected highlights from my previous profile:**
 
-<!-- Add screenshots of your previous contribution graph, repositories, and achievements here. -->
+![Previous GitHub contribution activity](Screenshot%202026-12-13%20190022.png)
 
 ### Connect
 
